@@ -30,9 +30,7 @@ module.exports = definePack({
   name,
   version,
   namespace: 'raweb',
-  // The pack uses other packs (uses), experimental in core until 1.19.0: a
-  // later minor may change it, so the range takes none.
-  core: '~1.18.0',
+  core: '^1.19.0',
   description: 'RAWeb 1.1, the Luxembourg accessibility framework',
   uses: [rgaa],
   rules: [],
