@@ -1,6 +1,6 @@
 {
   "name": "@surea11y/pack-raweb",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "RAWeb 1.1, Luxembourg's Web Accessibility Assessment Framework, as a pack for @surea11y/core: its criteria and tests, one result per criterion and the raweb-1.1 profile, built on @surea11y/pack-rgaa.",
   "keywords": [
     "accessibility",
