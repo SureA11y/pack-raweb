@@ -4,6 +4,14 @@ All notable changes to this package are documented here. This project adheres to
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-05
+
+Needs `@surea11y/core` 1.19.0 or a later 1.x release.
+
+### Changed
+
+- The pack's `core` range is `^1.19.0`. Core 1.19 makes `uses`, which the pack builds on pack-rgaa with, stable, so the pack uses no experimental API and takes later minor releases. A project on core 1.18 stays on pack-raweb 1.1.
+
 ## [1.1.0] - 2026-11-22
 
 Needs `@surea11y/core` 1.18.0 or a later 1.18 release.
