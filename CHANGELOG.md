@@ -4,6 +4,15 @@ All notable changes to this package are documented here. This project adheres to
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-12-12
+
+Needs `@surea11y/core` 1.20.0 or a later 1.x release, and builds on `@surea11y/pack-rgaa` 1.4.
+
+### Changed
+
+- **Each finding has its own severity.** With pack-rgaa 1.4, every rule the pack runs grades its findings on core 1.20's severity scale: each failing or undecided finding carries its severity and the reason for it (`severityBasis`), and a result takes the highest among its findings. Default severities follow pack-rgaa 1.4's, so a gate on severity can fail or pass a page it did not before.
+- The pack's `core` range is `^1.20.0`, as pack-rgaa 1.4 needs.
+
 ## [1.2.0] - 2026-12-05
 
 Needs `@surea11y/core` 1.19.0 or a later 1.x release.
