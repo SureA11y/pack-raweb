@@ -208,15 +208,15 @@ const OWN_ROWS = {
   // 9.2.2: one visible element of each computed role.
   'landmark-no-duplicate-main': {
     requirements: ['9.2.2'],
-    note: 'Asks about a page exposing more than one main landmark: RAWeb 9.2.2, condition 1, « un seul élément visible avec le rôle calculé de main ». Only landmarks exposed to assistive technologies are counted.'
+    note: 'Reports a page exposing more than one main landmark: RAWeb 9.2.2, condition 1, « un seul élément visible avec le rôle calculé de main ». Only landmarks exposed to assistive technologies are counted.'
   },
   'landmark-no-duplicate-banner': {
     requirements: ['9.2.2'],
-    note: 'Asks about a page exposing more than one banner landmark: RAWeb 9.2.2, condition 2, « un seul élément visible avec le rôle calculé de banner ».'
+    note: 'Reports a page exposing more than one banner landmark: RAWeb 9.2.2, condition 2, « un seul élément visible avec le rôle calculé de banner ».'
   },
   'landmark-no-duplicate-contentinfo': {
     requirements: ['9.2.2'],
-    note: 'Asks about a page exposing more than one contentinfo landmark: RAWeb 9.2.2, condition 3, « un seul élément visible avec le rôle calculé de contentinfo ».'
+    note: 'Reports a page exposing more than one contentinfo landmark: RAWeb 9.2.2, condition 3, « un seul élément visible avec le rôle calculé de contentinfo ».'
   },
   // 9.2.1, 9.2.3, 9.2.4: the zones' computed roles, and a page header or
   // footer nested where it loses its role.

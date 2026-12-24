@@ -4,6 +4,14 @@ All notable changes to this package are documented here. This project adheres to
 
 ## [Unreleased]
 
+## [1.3.1] - 2026-12-24
+
+Needs `@surea11y/core` 1.20 or a later 1.x (`^1.20.0`), as before. Before moving to core 1.21, update `@surea11y/pack-rgaa` to 1.4.1 too: it keeps a skipped heading level a question under 9.1.
+
+### Changed
+
+- **With core 1.21, a page with more than one main landmark fails 9.2** instead of being asked about: 9.2.2 allows a single visible one. The mapping notes for 9.2.2 say so for `main`, `banner` and `contentinfo`.
+
 ## [1.3.0] - 2026-12-12
 
 Needs `@surea11y/core` 1.20.0 or a later 1.x release, and builds on `@surea11y/pack-rgaa` 1.4.
