@@ -9,7 +9,7 @@ RAWeb's and RGAA's texts are quoted from their reference files: RAWeb 1.1, Servi
 | | Tests | With rules |
 |---|---:|---:|
 | Unchanged | 107 | 61 |
-| Form only | 104 | 78 |
+| Form only | 104 | 79 |
 | Reworded | 45 | 29 |
 | Removed | 2 | 2 |
 | Added under RGAA's criteria | 8 | |
