@@ -4,6 +4,18 @@ All notable changes to this package are documented here. This project adheres to
 
 ## [Unreleased]
 
+## [1.4.0] - 2026-12-24
+
+Needs `@surea11y/core` 1.21.0 or a later 1.x release, and builds on `@surea11y/pack-rgaa` 1.5.
+
+### Added
+
+- **3.3.1 asks about faint lines around links.** With pack-rgaa 1.5, the pack runs core 1.21's `link-line-contrast`: a link that only an underline or border under 3:1 sets apart from its text is asked about, never failed.
+
+### Changed
+
+- The pack's `core` range is `^1.21.0`, as pack-rgaa 1.5 needs. A project on core 1.20 stays on pack-raweb 1.3.
+
 ## [1.3.1] - 2026-12-24
 
 Needs `@surea11y/core` 1.20 or a later 1.x (`^1.20.0`), as before. Before moving to core 1.21, update `@surea11y/pack-rgaa` to 1.4.1 too: it keeps a skipped heading level a question under 9.1.
