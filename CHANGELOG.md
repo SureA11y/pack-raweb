@@ -4,6 +4,15 @@ All notable changes to this package are documented here. This project adheres to
 
 ## [Unreleased]
 
+## [1.5.0] - 2026-12-31
+
+Needs `@surea11y/core` 1.22 or a later 1.x (`^1.22.0`), and builds on `@surea11y/pack-rgaa` 1.6. For core 1.21, stay on 1.4.0.
+
+### Changed
+
+- **Works with pack-rgaa 1.6 and core 1.22.** Core 1.22 asks about a link in the same color as the text around it, where it used to fail it, so 10.6.1 leaves it for you to judge.
+- The pack's `core` range is `^1.22.0`, as pack-rgaa 1.6 needs.
+
 ## [1.4.0] - 2026-12-24
 
 Needs `@surea11y/core` 1.21.0 or a later 1.x release, and builds on `@surea11y/pack-rgaa` 1.5.
